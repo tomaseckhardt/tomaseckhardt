@@ -25,3 +25,17 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tomaseckhardt&show_icons=true&locale=en" alt="tomaseckhardt" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tomaseckhardt&" alt="tomaseckhardt" /></p>
+
+
+
+{
+  "name": "Tomáš Eckhardt",
+  "type": "Human / Developer",
+  "dependencies": ["Kofein", "StackOverflow", "Google"],
+  "features": {
+    "turning_coffee_into_code": true,
+    "writing_clean_code": "sometimes",
+    "works_on_my_machine": true
+  },
+  "bugs_created": "[ERROR: INTEGER OVERFLOW]"
+}
