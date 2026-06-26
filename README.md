@@ -3,6 +3,9 @@
 # 💫 About Me:
 I’m a QA Engineer specializing in Automation Testing, with a passion for Web Development. By day, I make sure software runs flawlessly and write automated scripts to catch bugs. By night, I turn my focus toward building web applications from scratch.<br><br>Having a background in QA gives me a unique perspective on development—I know exactly how things break, which helps me write more robust, reliable code.
 
+- 🌱 I’m currently learning **HTML, CSS and Javascript, and Typescript**
+
+- ⚡ Fun fact **I work as QA/QA engineer. Want to be a Web Developer.**
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tomas.eckhardt) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tomáš.eckhardt) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:eki7.te@gmail.com) 
@@ -25,5 +28,12 @@ I’m a QA Engineer specializing in Automation Testing, with a passion for Web D
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=tomaseckhardt&show_icons=true&locale=en&layout=compact" alt="tomaseckhardt" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tomaseckhardt&show_icons=true&locale=en" alt="tomaseckhardt" /></p>
+
+<p><img align="left" src="https://github-readme-streak-stats.herokuapp.com/?user=tomaseckhardt&" alt="tomaseckhardt" /></p>
+
+
+<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=tomaseckhardt&show_icons=true&theme=onedark&locale=en&layout=compact" alt="tomaseckhardt" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tomaseckhardt&show_icons=true&theme=tokyonight&locale=en" alt="tomaseckhardt" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tomaseckhardt&" alt="tomaseckhardt" /></p>
