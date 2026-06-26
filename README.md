@@ -17,10 +17,13 @@ I’m a QA Engineer specializing in Automation Testing, with a passion for Web D
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=tomaseckhardt&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
 
 ---
 [![](https://komarev.com/ghpvc/?username=tomaseckhardt&icon=2&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=tomaseckhardt&show_icons=true&locale=en&layout=compact" alt="tomaseckhardt" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tomaseckhardt&show_icons=true&locale=en" alt="tomaseckhardt" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tomaseckhardt&" alt="tomaseckhardt" /></p>
