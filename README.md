@@ -6,7 +6,7 @@ I’m a QA Engineer specializing in Automation Testing, with a passion for Web D
 
 - 🌱 I’m currently learning **HTML, CSS and Javascript, and Typescript**
 
-- ⚡ Fun fact **I work as QA/QA engineer. Want to be a Web Developer.**
+- ⚡ Fun fact **As a tester, I get paid to break things. As a developer, I do it for free in my own projects.**
 
 
 ## 🌐 Socials:
