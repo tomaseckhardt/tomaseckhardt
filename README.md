@@ -7,7 +7,7 @@ I’m a QA Engineer specializing in Automation Testing, with a passion for Web D
 - 🌱 I’m currently learning **HTML, CSS and Javascript, and Typescript**
 
 - ⚡ Fun fact **As a tester, I get paid to break things. As a developer, I do it for free in my own projects.**
-
+<button href= "ruin.eckhardt.cz">RUIN project</button>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tomas.eckhardt) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/tomáš.eckhardt](https://www.linkedin.com/in/tom%C3%A1%C5%A1-eckhardt-4a7600174/)) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:eki7.te@gmail.com) 
